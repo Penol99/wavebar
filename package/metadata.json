@@ -1,0 +1,24 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Wavebar"
+            }
+        ],
+        "Category": "Multimedia",
+        "Description": "Lightweight CAVA-powered audio spectrum that fills the free space in your panel",
+        "EnabledByDefault": true,
+        "FormFactors": [
+            "horizontal",
+            "vertical",
+            "desktop"
+        ],
+        "Icon": "view-media-visualization",
+        "Id": "local.wavebar",
+        "License": "MIT",
+        "Name": "Wavebar",
+        "Version": "1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
