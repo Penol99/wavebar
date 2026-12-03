@@ -2,6 +2,12 @@
 
 A lightweight audio spectrum widget for KDE Plasma 6 panels. It fills the free space in the panel.
 
+![Wavebar styles: bars, blocks, line and filled wave, with glow](screenshots/styles.png)
+
+In a panel, filling the space between the task manager and the system tray:
+
+![Wavebar in a Plasma panel](screenshots/panel.png)
+
 - **Backend:** a small C++ QML plugin runs `cava` (raw ASCII output) and reads only the newest frame, so no lag builds up. There's no Python or websocket server. cava gets `PR_SET_PDEATHSIG`, so it dies if plasmashell does.
 - **Renderer:** one vertex-coloured triangle mesh, drawn in a single scene-graph draw call with no custom shaders. It only repaints when the data changes. During silence cava sleeps (`sleep_timer`) and nothing redraws.
 - **Glow:** optional. Feathered halo rings drawn into the same mesh with near-additive blending. No offscreen layer and no blur pass.
